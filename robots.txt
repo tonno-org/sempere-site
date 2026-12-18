@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sempere.anthonywertz.com/sitemap-index.xml
+Sitemap: https://sempere.tonno.org/sitemap-index.xml
